@@ -1,0 +1,183 @@
+<resources>
+    <!-- App identity & required shared learner ID placeholder -->
+    <string name="app_name">Kilnstead Makers Week</string>
+    <string name="learner_id">Learner ID: UE-Edu-0001</string>
+    <string name="tagline">Festival programme, studios &amp; Maker Passport</string>
+
+    <!-- Generic states & actions -->
+    <string name="loading_programme">Loading programme data…</string>
+    <string name="loading_venues">Loading venues…</string>
+    <string name="loading_details">Loading details…</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_share">Share</string>
+    <string name="action_back">Navigate back</string>
+    <string name="coming_soon_passport">Maker Passport screen is scheduled for the next stage.</string>
+    <string name="coming_soon_sync">Settings &amp; HTTPS Sync screen is scheduled for the next stage.</string>
+    <string name="error_generic_load">Unable to load data right now. Please try again.</string>
+    <string name="sample_data_notice">Sample offline data active — replace with official festival feed when supplied.</string>
+
+    <!-- MainActivity Home Hub -->
+    <string name="home_sync_loading">Preparing offline programme…</string>
+    <string name="home_sync_ready_seed">Offline Seed · %1$s</string>
+    <string name="home_sync_ready_remote">HTTPS Synced · %1$s</string>
+    <string name="home_sync_ready_none">Programme unavailable</string>
+    <string name="home_passport_title">Maker Passport Progress</string>
+    <string name="home_passport_count">%1$d of %2$d stamps collected</string>
+    <string name="home_saved_count">%1$d saved sessions</string>
+    <string name="home_stats_summary">%1$d active sessions across %2$d venues</string>
+    <string name="home_nav_programme">Browse Programme</string>
+    <string name="home_nav_programme_desc">Search sessions by day, category or studio</string>
+    <string name="home_nav_saved">Saved Schedule</string>
+    <string name="home_nav_saved_desc">Quick access to your bookmarked sessions</string>
+    <string name="home_nav_venues">Venues &amp; Studios</string>
+    <string name="home_nav_venues_desc">Explore locations, hours and accessibility</string>
+    <string name="home_nav_passport">Maker Passport</string>
+    <string name="home_nav_passport_desc">View stamps, bookmarks, notes &amp; export</string>
+    <string name="home_nav_settings">Settings &amp; Sync</string>
+    <string name="home_nav_settings_desc">Profile, theme, passport goal &amp; HTTPS sync</string>
+    <string name="home_nav_about">About &amp; Learner ID</string>
+    <string name="home_nav_about_desc">App version, learner ID &amp; data notices</string>
+
+    <!-- ProgrammeActivity -->
+    <string name="title_programme">Programme</string>
+    <string name="title_saved_schedule">Saved Schedule</string>
+    <string name="hint_search_programme">Search title, maker, category or venue</string>
+    <string name="filter_all_days">All days</string>
+    <string name="filter_all_categories">All categories</string>
+    <string name="filter_saved_only">Saved only</string>
+    <string name="filter_show_cancelled">Show cancelled</string>
+    <string name="filter_venue_banner">Filtered by venue: %1$s</string>
+    <string name="empty_programme_title">No matching sessions</string>
+    <string name="empty_programme_desc">Try clearing search text or adjusting your day, category or venue filters.</string>
+    <string name="empty_saved_desc">Bookmark sessions from the programme to build your personal schedule.</string>
+    <string name="status_cancelled">CANCELLED</string>
+    <string name="status_rescheduled">RESCHEDULED</string>
+    <string name="status_scheduled">SCHEDULED</string>
+    <string name="status_archived">ARCHIVED</string>
+    <string name="badge_saved">Saved</string>
+    <string name="badge_stamped">Stamped</string>
+    <string name="cd_saved_icon">Session saved</string>
+    <string name="cd_stamped_icon">Session stamp verified</string>
+
+    <!-- SessionDetailActivity -->
+    <string name="title_session_detail">Session Details</string>
+    <string name="label_hosted_by">Led by %1$s</string>
+    <string name="label_materials">Materials &amp; Notes</string>
+    <string name="label_summary">About this session</string>
+    <string name="label_venue">Venue</string>
+    <string name="action_view_venue">View venue details</string>
+    <string name="action_bookmark_add">Save to Schedule</string>
+    <string name="action_bookmark_remove">Saved — Remove</string>
+    <string name="action_verify_stamp">Verify &amp; Stamp with Code</string>
+    <string name="label_stamp_verified">Verified Passport Stamp (%1$s)</string>
+    <string name="label_stamp_verified_time">Stamped on %1$s</string>
+    <string name="label_stamp_unavailable">No verification code configured for this session.</string>
+    <string name="label_personal_note">Personal Note</string>
+    <string name="hint_personal_note">Record reflections or materials to remember…</string>
+    <string name="action_save_note">Save Note</string>
+    <string name="msg_note_saved">Personal note saved.</string>
+    <string name="msg_bookmark_added">Added to your saved schedule.</string>
+    <string name="msg_bookmark_removed">Removed from your saved schedule.</string>
+    <string name="msg_session_not_found">This session could not be found.</string>
+    <string name="dialog_stamp_title">Enter Studio / Maker Code</string>
+    <string name="dialog_stamp_message">Enter the code provided at the studio to record a verified Passport stamp.</string>
+    <string name="hint_studio_code">e.g. SAMPLE-KILN-01</string>
+    <string name="action_verify">Verify</string>
+    <string name="msg_stamp_verified">Passport stamp verified and saved.</string>
+    <string name="msg_stamp_already">This session is already stamped.</string>
+    <string name="msg_stamp_invalid">Code not recognised for this session. Please check and try again.</string>
+    <string name="msg_stamp_empty">Please enter a studio code.</string>
+    <string name="msg_stamp_cooldown">Too many incorrect attempts. Please wait %1$d seconds.</string>
+    <string name="share_session_text">%1$s (%2$s)\n%3$s · %4$s\nVenue: %5$s (%6$s)\nShared from Kilnstead Makers Week</string>
+    <string name="share_session_chooser">Share session</string>
+
+    <!-- VenuesActivity & VenueDetailActivity -->
+    <string name="title_venues">Venues &amp; Studios</string>
+    <string name="title_venue_detail">Venue Details</string>
+    <string name="empty_venues_title">No venues available</string>
+    <string name="empty_venues_desc">Programme venues will appear once offline seed data is loaded.</string>
+    <string name="venue_session_count_zero">No active sessions</string>
+    <string name="venue_session_count_one">1 active session</string>
+    <string name="venue_session_count_other">%1$d active sessions</string>
+    <string name="badge_accessible">Step-free access</string>
+    <string name="badge_limited_access">Limited step-free access</string>
+    <string name="label_open_hours">Opening hours</string>
+    <string name="label_map_ref">Location reference</string>
+    <string name="label_accessibility">Accessibility</string>
+    <string name="action_view_venue_sessions">View Sessions Here</string>
+    <string name="action_directions">Open in Maps</string>
+    <string name="msg_directions_unavailable">Map coordinates are not available for this sample venue yet.</string>
+    <string name="msg_no_maps_app">No maps application found on this device.</string>
+    <string name="msg_venue_not_found">This venue could not be found.</string>
+
+    <!-- AboutActivity -->
+    <string name="title_about">About</string>
+    <string name="about_version">Version %1$s (%2$d)</string>
+    <string name="about_learner_heading">Coursework Submission</string>
+    <string name="about_description">Kilnstead Makers Week is an offline-first Android companion app for browsing festival sessions, exploring studios, verifying Maker Passport stamps with studio codes, and exporting visit records.</string>
+    <string name="about_data_heading">Programme Data Status</string>
+    <string name="about_data_source">Source: %1$s</string>
+    <string name="about_data_version">Programme version: %1$s</string>
+    <string name="about_security_heading">Studio-Code Verification Note</string>
+    <string name="about_security_body">Offline salted SHA-256 studio-code checking is designed for festival demonstration and coursework use. It is not tamper-proof server authentication; production deployments should validate codes on a server.</string>
+
+    <!-- PassportActivity & Export -->
+    <string name="title_passport">Maker Passport</string>
+    <string name="passport_visitor_default">Kilnstead Visitor</string>
+    <string name="passport_filter_all">All</string>
+    <string name="passport_filter_stamped">Stamped</string>
+    <string name="passport_filter_bookmarked">Bookmarked</string>
+    <string name="action_export_txt">Save .txt</string>
+    <string name="action_share_txt">Share .txt</string>
+    <string name="loading_passport">Loading Maker Passport…</string>
+    <string name="empty_passport_title">No passport entries yet</string>
+    <string name="empty_passport_all_desc">Bookmark sessions, save personal notes, or verify a studio code to populate your Maker Passport.</string>
+    <string name="empty_passport_stamped_desc">No verified stamps yet. Open a session and enter its studio code to collect a stamp.</string>
+    <string name="empty_passport_bookmarked_desc">No bookmarked sessions yet. Save sessions from the programme to plan your visit.</string>
+    <string name="passport_note_label">Note: %1$s</string>
+    <string name="msg_export_saved">Passport exported successfully.</string>
+    <string name="msg_export_cancelled">Export cancelled.</string>
+    <string name="msg_export_failed">Unable to export Passport file. Please try again.</string>
+    <string name="msg_share_failed">Unable to prepare Passport file for sharing.</string>
+    <string name="share_passport_chooser">Share Maker Passport</string>
+
+    <!-- SettingsSyncActivity -->
+    <string name="title_settings_sync">Settings &amp; Sync</string>
+    <string name="settings_profile_heading">Visitor Profile</string>
+    <string name="hint_visitor_name">Visitor name (shown on Passport &amp; export)</string>
+    <string name="hint_visitor_email">Email address (optional, for export header)</string>
+    <string name="label_passport_goal">Passport Stamp Goal</string>
+    <string name="hint_passport_goal">e.g. 5</string>
+    <string name="action_save_profile">Save Profile</string>
+    <string name="msg_profile_saved">Visitor profile updated.</string>
+    <string name="msg_goal_invalid">Enter a stamp goal of 1 or higher.</string>
+    <string name="settings_theme_heading">Appearance</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_sync_heading">Programme Sync</string>
+    <string name="settings_wifi_only">Wi-Fi only for HTTPS updates</string>
+    <string name="settings_sync_source">Source: %1$s</string>
+    <string name="settings_sync_version">Version: %1$s</string>
+    <string name="settings_sync_last">Last checked: %1$s</string>
+    <string name="settings_sync_never">Never</string>
+    <string name="settings_endpoint_unconfigured">Remote endpoint: Not configured (offline mode active)</string>
+    <string name="settings_endpoint_configured">Remote endpoint: HTTPS configured</string>
+    <string name="action_check_updates">Check for Updates</string>
+    <string name="action_clear_sync_cache">Clear Sync Cache</string>
+    <string name="msg_sync_in_progress">Checking for programme updates…</string>
+    <string name="msg_sync_cache_cleared">ETag and Last-Modified cache cleared.</string>
+    <string name="action_open_about">Open About &amp; Learner ID</string>
+
+    <!-- GuideWebViewActivity (Local HTML Guides) -->
+    <string name="title_venue_guide">Venue Guide</string>
+    <string name="title_accessibility_guide">Accessibility Guide</string>
+    <string name="action_open_venue_guide">Open Venue Guide</string>
+    <string name="action_open_accessibility_guide">Accessibility Guide</string>
+    <string name="msg_guide_invalid">This guide could not be opened because the path is invalid or unavailable.</string>
+    <string name="msg_guide_load_error">Unable to display the offline guide right now.</string>
+    <string name="msg_no_browser_app">No browser app found to open this link.</string>
+</resources>

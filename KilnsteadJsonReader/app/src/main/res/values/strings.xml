@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">P3 – JSON Reader</string>
+    <string name="learner_id">Learner ID: UE-Edu-0001</string>
+    <string name="subtitle">Parses programme_update.json off the main thread using built-in org.json.</string>
+    <string name="action_load_valid">Reload Valid JSON</string>
+    <string name="action_test_invalid">Test Invalid JSON</string>
+    <string name="action_retry">Retry</string>
+    <string name="loading_json">Parsing programme JSON on background thread…</string>
+    <string name="meta_version">Version: %1$s</string>
+    <string name="meta_updated">Updated: %1$s</string>
+    <string name="meta_sessions_count">%1$d sessions parsed</string>
+    <string name="error_heading">JSON Parsing Error</string>
+    <string name="session_header">%1$s · %2$s</string>
+    <string name="session_maker_start">Maker: %1$s · Start: %2$s</string>
+    <string name="session_details_row">%1$d min · Lang: %2$s · Seats: %3$d</string>
+    <string name="session_code_access">Stamp: %1$s · Access: %2$s</string>
+</resources>

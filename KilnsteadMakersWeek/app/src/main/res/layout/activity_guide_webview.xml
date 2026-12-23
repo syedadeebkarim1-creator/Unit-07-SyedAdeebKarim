@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kmw_surface"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/kmw_surface_card"
+        app:titleTextColor="@color/kmw_on_surface" />
+
+    <ProgressBar
+        android:id="@+id/progressGuide"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/kmw_outline" />
+
+    <FrameLayout
+        android:id="@+id/guideContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <WebView
+            android:id="@+id/webViewGuide"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <LinearLayout
+            android:id="@+id/layoutGuideError"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/kmw_surface"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/kmw_space_xl"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvGuideError"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/msg_guide_invalid"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textColor="@color/kmw_on_surface" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGuideRetry"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_md"
+                android:minHeight="@dimen/kmw_touch_min"
+                android:text="@string/action_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <include layout="@layout/include_learner_footer" />
+
+</LinearLayout>
+

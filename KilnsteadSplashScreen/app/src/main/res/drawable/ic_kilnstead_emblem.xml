@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer stamped festival seal ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,8a52,52 0 1,0 0,104a52,52 0 1,0 0,-104z"
+        android:strokeWidth="2"
+        android:strokeColor="@color/kmw_primary" />
+
+    <!-- Subtle inner hairline seal ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,15a45,45 0 1,0 0,90a45,45 0 1,0 0,-90z"
+        android:strokeWidth="1"
+        android:strokeColor="@color/kmw_halo_stroke" />
+
+    <!-- Decorative horizon ticks flanking the arch base -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,80L31,80M89,80L96,80"
+        android:strokeWidth="1.5"
+        android:strokeColor="@color/kmw_primary" />
+
+    <!-- Architectural kiln arch body -->
+    <path
+        android:fillColor="@color/kmw_primary"
+        android:pathData="M60,28C43.4,28 32,40.4 32,57v23c0,2.2 1.8,4 4,4h48c2.2,0 4,-1.8 4,-4V57C88,40.4 76.6,28 60,28zM74,77H46V59c0,-7.7 6.3,-14 14,-14s14,6.3 14,14V77z" />
+
+    <!-- Kiln chimney crown accent -->
+    <path
+        android:fillColor="@color/kmw_emblem_dark"
+        android:pathData="M53,24h14v5h-14z" />
+
+    <!-- Inner hearth / ceramic vessel silhouette -->
+    <path
+        android:fillColor="@color/kmw_emblem_dark"
+        android:pathData="M60,52c-3.8,0 -7,3.1 -7,7c0,2.6 1.5,4.9 3.6,6.1L55,75h10l-1.6,-9.9C65.5,63.9 67,61.6 67,59C67,55.1 63.8,52 60,52z" />
+
+    <!-- Warm ember / spark highlight inside the kiln -->
+    <path
+        android:fillColor="@color/kmw_emblem_cream"
+        android:pathData="M60,56.5c-1.4,1.9 -2.2,3.1 -2.2,4.3c0,1.2 1,2.2 2.2,2.2s2.2,-1 2.2,-2.2C62.2,59.6 61.4,58.4 60,56.5z" />
+</vector>

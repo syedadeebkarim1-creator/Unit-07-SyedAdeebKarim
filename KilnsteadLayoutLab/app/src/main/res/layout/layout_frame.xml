@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genuine FrameLayout root demonstrating layered layout_gravity and margin positioning -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/demoRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kmw_surface"
+    android:padding="20dp">
+
+    <!-- Top layer: Banner -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="@drawable/bg_banner_rounded"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <TextView
+            android:id="@+id/tvLayoutTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_frame"
+            android:textColor="@color/kmw_on_primary_container"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvLayoutDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/desc_frame"
+            android:textColor="@color/kmw_on_primary_container"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Center layer: Workshop card -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="260dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_card_rounded"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/ivWorkshopIcon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="top|center_horizontal"
+            android:contentDescription="@string/workshop_icon_desc"
+            android:src="@drawable/ic_workshop_badge" />
+
+        <TextView
+            android:id="@+id/tvWorkshopTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="84dp"
+            android:fontFamily="serif"
+            android:text="@string/workshop_title"
+            android:textColor="@color/kmw_on_surface"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvWorkshopSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="116dp"
+            android:text="@string/workshop_subtitle"
+            android:textColor="@color/kmw_on_surface_muted"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|start"
+            android:background="@color/kmw_surface_subtle"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/tvTimeLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/workshop_time_label"
+                android:textColor="@color/kmw_primary"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTimeValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/workshop_time_value"
+                android:textColor="@color/kmw_on_surface"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:background="@color/kmw_surface_subtle"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/tvRoomLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/workshop_room_label"
+                android:textColor="@color/kmw_primary"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvRoomValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/workshop_room_value"
+                android:textColor="@color/kmw_on_surface"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Bottom action buttons positioned above footer via marginBottom -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSave"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_marginBottom="56dp"
+        android:minHeight="48dp"
+        android:text="@string/action_save" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBack"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginBottom="56dp"
+        android:minHeight="48dp"
+        android:text="@string/action_back" />
+
+    <!-- Bottom layer: Learner ID footer -->
+    <TextView
+        android:id="@+id/tvLearnerId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@color/kmw_footer_bg"
+        android:gravity="center"
+        android:padding="10dp"
+        android:text="@string/learner_id"
+        android:textAppearance="?attr/textAppearanceLabelMedium"
+        android:textColor="@color/kmw_footer_fg" />
+
+</FrameLayout>
+

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kmw_surface"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/kmw_surface_card"
+        app:titleTextColor="@color/kmw_on_surface" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/kmw_outline" />
+
+    <!-- Header summary + export actions + filter bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/kmw_surface_card"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/kmw_space_md"
+        android:paddingTop="@dimen/kmw_space_sm"
+        android:paddingEnd="@dimen/kmw_space_md"
+        android:paddingBottom="@dimen/kmw_space_sm">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/kmw_primary_container"
+            app:cardCornerRadius="@dimen/kmw_card_radius"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/kmw_space_md">
+
+                <TextView
+                    android:id="@+id/tvPassportVisitor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/passport_visitor_default"
+                    android:textAppearance="?attr/textAppearanceTitleMedium"
+                    android:textColor="@color/kmw_on_primary_container"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvPassportProgressText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/kmw_on_primary_container" />
+
+                <ProgressBar
+                    android:id="@+id/progressPassportPage"
+                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/kmw_space_xs"
+                    android:max="5"
+                    android:progress="0" />
+
+                <TextView
+                    android:id="@+id/tvPassportSavedSummary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="?attr/textAppearanceLabelMedium"
+                    android:textColor="@color/kmw_on_primary_container" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Export & Share buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/kmw_space_sm"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnExportPassport"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/kmw_space_xs"
+                android:layout_weight="1"
+                android:minHeight="@dimen/kmw_touch_min"
+                android:text="@string/action_export_txt" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSharePassport"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/kmw_space_xs"
+                android:layout_weight="1"
+                android:minHeight="@dimen/kmw_touch_min"
+                android:text="@string/action_share_txt" />
+        </LinearLayout>
+
+        <!-- Filter toggle group: All (default), Stamped, Bookmarked -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/kmw_space_xs"
+            android:scrollbars="none">
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/togglePassportFilter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:checkedButton="@id/btnFilterAll"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnFilterAll"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="@dimen/kmw_touch_min"
+                    android:text="@string/passport_filter_all" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnFilterStamped"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="@dimen/kmw_touch_min"
+                    android:text="@string/passport_filter_stamped" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnFilterBookmarked"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="@dimen/kmw_touch_min"
+                    android:text="@string/passport_filter_bookmarked" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/kmw_outline" />
+
+    <!-- Content Area -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvPassportEntries"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:padding="@dimen/kmw_space_md" />
+
+        <LinearLayout
+            android:id="@+id/layoutPassportLoading"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <ProgressBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_md"
+                android:text="@string/loading_passport"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="@color/kmw_on_surface_muted" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutPassportEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/kmw_space_xl"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvPassportEmptyTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/empty_passport_title"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textColor="@color/kmw_on_surface" />
+
+            <TextView
+                android:id="@+id/tvPassportEmptyDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_xs"
+                android:gravity="center"
+                android:text="@string/empty_passport_all_desc"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="@color/kmw_on_surface_muted" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPassportRetry"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_md"
+                android:minHeight="@dimen/kmw_touch_min"
+                android:text="@string/action_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <include layout="@layout/include_learner_footer" />
+
+</LinearLayout>
+

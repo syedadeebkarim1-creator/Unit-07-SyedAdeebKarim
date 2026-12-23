@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kmw_surface"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/kmw_surface_card"
+        app:titleTextColor="@color/kmw_on_surface" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/kmw_outline" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/kmw_surface_card"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/kmw_space_md"
+        android:paddingTop="@dimen/kmw_space_xs"
+        android:paddingEnd="@dimen/kmw_space_md"
+        android:paddingBottom="@dimen/kmw_space_xs">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVenuesGuide"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/kmw_touch_min"
+            android:text="@string/title_venue_guide" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVenuesAccessibilityGuide"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/kmw_touch_min"
+            android:text="@string/action_open_accessibility_guide" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/kmw_outline" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvVenues"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:padding="@dimen/kmw_space_md" />
+
+        <LinearLayout
+            android:id="@+id/layoutVenuesLoading"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <ProgressBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_md"
+                android:text="@string/loading_venues"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="@color/kmw_on_surface_muted" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutVenuesEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/kmw_space_xl"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvVenuesEmptyTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/empty_venues_title"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:textColor="@color/kmw_on_surface" />
+
+            <TextView
+                android:id="@+id/tvVenuesEmptyDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_xs"
+                android:gravity="center"
+                android:text="@string/empty_venues_desc"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="@color/kmw_on_surface_muted" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVenuesRetry"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_md"
+                android:minHeight="@dimen/kmw_touch_min"
+                android:text="@string/action_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <include layout="@layout/include_learner_footer" />
+
+</LinearLayout>
+

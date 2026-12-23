@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kmw_primary">#B35432</color>
+    <color name="kmw_on_primary">#FFFFFFFF</color>
+    <color name="kmw_primary_container">#F3DDD1</color>
+    <color name="kmw_on_primary_container">#3B1609</color>
+    <color name="kmw_surface">#F7F0E6</color>
+    <color name="kmw_surface_card">#FFFCF8</color>
+    <color name="kmw_surface_subtle">#EFE5D8</color>
+    <color name="kmw_on_surface">#2B1E17</color>
+    <color name="kmw_on_surface_muted">#6B574C</color>
+    <color name="kmw_outline">#E2D4C4</color>
+    <color name="kmw_footer_bg">#ECE1D3</color>
+    <color name="kmw_footer_fg">#4A3A31</color>
+</resources>
+

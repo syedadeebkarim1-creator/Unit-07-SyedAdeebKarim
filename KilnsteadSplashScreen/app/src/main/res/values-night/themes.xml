@@ -1,0 +1,14 @@
+<resources>
+    <style name="Base.Theme.KilnsteadSplashScreen" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/kmw_primary</item>
+        <item name="colorOnPrimary">@color/kmw_on_primary</item>
+        <item name="colorPrimaryContainer">@color/kmw_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/kmw_on_primary_container</item>
+        <item name="android:colorBackground">@color/kmw_surface</item>
+        <item name="android:windowBackground">@color/kmw_surface</item>
+        <item name="colorSurface">@color/kmw_surface</item>
+        <item name="colorOnSurface">@color/kmw_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/kmw_on_surface_muted</item>
+        <item name="colorOutline">@color/kmw_outline</item>
+    </style>
+</resources>

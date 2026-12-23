@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genuine TableLayout root demonstrating TableRow, stretchColumns, and layout_span -->
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/demoRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kmw_surface"
+    android:padding="20dp"
+    android:stretchColumns="*">
+
+    <!-- Row 1: Full-width banner (spans 2 columns) -->
+    <TableRow android:layout_marginBottom="20dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_span="2"
+            android:background="@drawable/bg_banner_rounded"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/tvLayoutTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_table"
+                android:textColor="@color/kmw_on_primary_container"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvLayoutDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/desc_table"
+                android:textColor="@color/kmw_on_primary_container"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </TableRow>
+
+    <!-- Row 2: Workshop badge (spans 2 columns) -->
+    <TableRow
+        android:gravity="center_horizontal"
+        android:paddingTop="8dp">
+
+        <ImageView
+            android:id="@+id/ivWorkshopIcon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_span="2"
+            android:contentDescription="@string/workshop_icon_desc"
+            android:src="@drawable/ic_workshop_badge" />
+    </TableRow>
+
+    <!-- Row 3: Title (spans 2 columns) -->
+    <TableRow
+        android:gravity="center_horizontal"
+        android:paddingTop="12dp">
+
+        <TextView
+            android:id="@+id/tvWorkshopTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_span="2"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:text="@string/workshop_title"
+            android:textColor="@color/kmw_on_surface"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </TableRow>
+
+    <!-- Row 4: Subtitle (spans 2 columns) -->
+    <TableRow
+        android:gravity="center_horizontal"
+        android:paddingTop="4dp"
+        android:paddingBottom="20dp">
+
+        <TextView
+            android:id="@+id/tvWorkshopSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_span="2"
+            android:gravity="center"
+            android:text="@string/workshop_subtitle"
+            android:textColor="@color/kmw_on_surface_muted"
+            android:textSize="14sp" />
+    </TableRow>
+
+    <!-- Row 5: Two-column labels -->
+    <TableRow android:background="@color/kmw_surface_subtle">
+
+        <TextView
+            android:id="@+id/tvTimeLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="12dp"
+            android:text="@string/workshop_time_label"
+            android:textColor="@color/kmw_primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvRoomLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="12dp"
+            android:text="@string/workshop_room_label"
+            android:textColor="@color/kmw_primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </TableRow>
+
+    <!-- Row 6: Two-column values -->
+    <TableRow
+        android:layout_marginBottom="20dp"
+        android:background="@color/kmw_surface_subtle">
+
+        <TextView
+            android:id="@+id/tvTimeValue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="12dp"
+            android:text="@string/workshop_time_value"
+            android:textColor="@color/kmw_on_surface"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvRoomValue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="12dp"
+            android:text="@string/workshop_room_value"
+            android:textColor="@color/kmw_on_surface"
+            android:textSize="14sp" />
+    </TableRow>
+
+    <!-- Row 7: Action buttons -->
+    <TableRow android:paddingTop="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:minHeight="48dp"
+            android:text="@string/action_save" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBack"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:minHeight="48dp"
+            android:text="@string/action_back" />
+    </TableRow>
+
+    <!-- Spacer row -->
+    <TableRow
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_span="2" />
+    </TableRow>
+
+    <!-- Row 8: Footer (spans 2 columns) -->
+    <TableRow>
+
+        <TextView
+            android:id="@+id/tvLearnerId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_span="2"
+            android:background="@color/kmw_footer_bg"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="@string/learner_id"
+            android:textAppearance="?attr/textAppearanceLabelMedium"
+            android:textColor="@color/kmw_footer_fg" />
+    </TableRow>
+
+</TableLayout>
+

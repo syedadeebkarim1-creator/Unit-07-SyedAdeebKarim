@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kmw_surface"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/kmw_surface_card"
+        app:titleTextColor="@color/kmw_on_surface" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/kmw_outline" />
+
+    <!-- Landscape two-column body: scrollable filter rail + full-height session list -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <ScrollView
+            android:layout_width="260dp"
+            android:layout_height="match_parent"
+            android:background="@color/kmw_surface_card"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/kmw_space_md">
+
+                <EditText
+                    android:id="@+id/etSearchProgramme"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_badge_rounded"
+                    android:hint="@string/hint_search_programme"
+                    android:imeOptions="actionSearch"
+                    android:importantForAutofill="no"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:minHeight="@dimen/kmw_touch_min"
+                    android:paddingStart="@dimen/kmw_space_md"
+                    android:paddingEnd="@dimen/kmw_space_md"
+                    android:textColor="@color/kmw_on_surface"
+                    android:textColorHint="@color/kmw_on_surface_muted" />
+
+                <Spinner
+                    android:id="@+id/spinnerDay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/kmw_space_sm"
+                    android:minHeight="@dimen/kmw_touch_min" />
+
+                <Spinner
+                    android:id="@+id/spinnerCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/kmw_space_xs"
+                    android:minHeight="@dimen/kmw_touch_min" />
+
+                <CheckBox
+                    android:id="@+id/cbSavedOnly"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/kmw_space_xs"
+                    android:minHeight="@dimen/kmw_touch_min"
+                    android:text="@string/filter_saved_only"
+                    android:textColor="@color/kmw_on_surface" />
+
+                <CheckBox
+                    android:id="@+id/cbShowCancelled"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="@dimen/kmw_touch_min"
+                    android:text="@string/filter_show_cancelled"
+                    android:textColor="@color/kmw_on_surface" />
+
+                <!-- Venue filter banner -->
+                <LinearLayout
+                    android:id="@+id/layoutVenueFilterBanner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/kmw_space_sm"
+                    android:background="@color/kmw_primary_container"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/kmw_space_sm"
+                    android:paddingEnd="@dimen/kmw_space_xs"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/tvVenueFilterBanner"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:textAppearance="?attr/textAppearanceLabelMedium"
+                        android:textColor="@color/kmw_on_primary_container" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnClearVenueFilter"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:minHeight="@dimen/kmw_touch_min"
+                        android:text="@string/action_clear"
+                        android:textColor="@color/kmw_on_primary_container" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/kmw_outline" />
+
+        <!-- Content Area: RecyclerView + Loading / Empty / Error states -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvSessions"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:padding="@dimen/kmw_space_md" />
+
+            <LinearLayout
+                android:id="@+id/layoutProgrammeLoading"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/kmw_space_xl"
+                android:visibility="gone">
+
+                <ProgressBar
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/kmw_space_md"
+                    android:text="@string/loading_programme"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/kmw_on_surface_muted" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutProgrammeEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/kmw_space_xl"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tvEmptyTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/empty_programme_title"
+                    android:textAppearance="?attr/textAppearanceTitleMedium"
+                    android:textColor="@color/kmw_on_surface" />
+
+                <TextView
+                    android:id="@+id/tvEmptyDesc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/kmw_space_xs"
+                    android:gravity="center"
+                    android:text="@string/empty_programme_desc"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/kmw_on_surface_muted" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnProgrammeRetry"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/kmw_space_md"
+                    android:minHeight="@dimen/kmw_touch_min"
+                    android:text="@string/action_retry"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <include layout="@layout/include_learner_footer" />
+
+</LinearLayout>
+

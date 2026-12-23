@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/kmw_space_sm"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/kmw_surface_card"
+    app:cardCornerRadius="@dimen/kmw_card_radius"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/kmw_outline"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/kmw_space_md">
+
+        <!-- Top row: day/time + icons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvPassportTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/kmw_primary"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/ivPassportStamped"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginStart="@dimen/kmw_space_xs"
+                android:contentDescription="@string/cd_stamped_icon"
+                android:src="@drawable/ic_verified"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/ivPassportSaved"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginStart="@dimen/kmw_space_xs"
+                android:contentDescription="@string/cd_saved_icon"
+                android:src="@drawable/ic_bookmark_filled"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvPassportTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/kmw_space_xs"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="@color/kmw_on_surface" />
+
+        <TextView
+            android:id="@+id/tvPassportVenue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/kmw_on_surface_muted" />
+
+        <!-- Badges -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/kmw_space_sm"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvPassportBadgeStamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_rounded"
+                android:paddingStart="@dimen/kmw_space_sm"
+                android:paddingTop="2dp"
+                android:paddingEnd="@dimen/kmw_space_sm"
+                android:paddingBottom="2dp"
+                android:text="@string/badge_stamped"
+                android:textAppearance="?attr/textAppearanceLabelSmall"
+                android:textColor="@color/kmw_status_verified_fg"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvPassportBadgeSaved"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/kmw_space_xs"
+                android:background="@drawable/bg_badge_rounded"
+                android:paddingStart="@dimen/kmw_space_sm"
+                android:paddingTop="2dp"
+                android:paddingEnd="@dimen/kmw_space_sm"
+                android:paddingBottom="2dp"
+                android:text="@string/badge_saved"
+                android:textAppearance="?attr/textAppearanceLabelSmall"
+                android:textColor="@color/kmw_on_surface"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvPassportBadgeStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/kmw_space_xs"
+                android:background="@drawable/bg_badge_rounded"
+                android:paddingStart="@dimen/kmw_space_sm"
+                android:paddingTop="2dp"
+                android:paddingEnd="@dimen/kmw_space_sm"
+                android:paddingBottom="2dp"
+                android:textAppearance="?attr/textAppearanceLabelSmall"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Stamped timestamp -->
+        <TextView
+            android:id="@+id/tvPassportStampedTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/kmw_space_xs"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/kmw_status_verified_fg"
+            android:visibility="gone" />
+
+        <!-- Personal note -->
+        <TextView
+            android:id="@+id/tvPassportNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/kmw_space_xs"
+            android:background="@color/kmw_surface_subtle"
+            android:padding="@dimen/kmw_space_sm"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="@color/kmw_on_surface"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+

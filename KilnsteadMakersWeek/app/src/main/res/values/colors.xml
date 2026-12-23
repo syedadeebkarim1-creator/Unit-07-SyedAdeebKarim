@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base legacy entries -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Kilnstead Makers Week Craft Palette (Light) -->
+    <color name="kmw_primary">#9A4A2E</color>
+    <color name="kmw_on_primary">#FFFFFFFF</color>
+    <color name="kmw_primary_container">#FFDAD0</color>
+    <color name="kmw_on_primary_container">#3B1205</color>
+
+    <color name="kmw_secondary">#55645C</color>
+    <color name="kmw_on_secondary">#FFFFFFFF</color>
+    <color name="kmw_secondary_container">#D7E7DD</color>
+    <color name="kmw_on_secondary_container">#14201A</color>
+
+    <color name="kmw_surface">#FAF6F1</color>
+    <color name="kmw_surface_card">#FFFFFFFF</color>
+    <color name="kmw_surface_subtle">#F0EAE2</color>
+    <color name="kmw_on_surface">#221E1B</color>
+    <color name="kmw_on_surface_muted">#5E5650</color>
+    <color name="kmw_outline">#D6CCC2</color>
+
+    <!-- Semantic Status Colours (Light) -->
+    <color name="kmw_status_verified_bg">#E0F0E6</color>
+    <color name="kmw_status_verified_fg">#1E5B37</color>
+    <color name="kmw_status_warning_bg">#FFF0D6</color>
+    <color name="kmw_status_warning_fg">#7A4A00</color>
+    <color name="kmw_status_error_bg">#FDE4E4</color>
+    <color name="kmw_status_error_fg">#8B1E1E</color>
+    <color name="kmw_footer_bg">#EAE2D8</color>
+    <color name="kmw_footer_fg">#3A332E</color>
+</resources>

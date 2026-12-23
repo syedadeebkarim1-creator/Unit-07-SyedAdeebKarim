@@ -1,0 +1,31 @@
+Kilnstead Makers Week — Live SQLite Database Dump (Read-Only)
+Source: emulator-5554 / com.kilnstead.makersweek / databases/kilnstead_makers_week.db (53,248 bytes)
+Learner ID: UE-Edu-0001
+
+Tables (3): passport_entries, sessions, venues
+
+=== TABLE: passport_entries (rows=2) ===
+COLUMNS: entry_id | session_id | is_bookmarked | is_stamped | stamped_at_utc | stamp_method | personal_note | modified_at_utc
+  1 | sample_sess_001 | 1 | 0 | NULL | NULL | My favorite pottery session | 1797996679317
+  3 | sample_sess_003 | 0 | 1 | 1797660093514 | CODE_VERIFIED |  | 1797660093514
+
+=== TABLE: sessions (rows=6) ===
+COLUMNS: session_id | venue_id | title | maker_name | category | day_label | start_time_utc | end_time_utc | summary | materials_note | stamp_code_hash | stamp_code_salt | status | is_active | updated_at_utc
+  sample_sess_001 | sample_kiln_barn | [Sample] Throwing Stoneware Mugs | Sample Ceramicist A | Ceramics | Day 1 | 1791795600000 | 1791801000000 | Sample beginner demonstration covering centring clay and pulling even walls. | Aprons provided. | 1a1cbf4a6ee0097e1e336922a9a3d9c27390f2d13e73e6a22a460b4c4859bacd | kiln_salt_01 | SCHEDULED | 1 | 1797658621156
+  sample_sess_002 | sample_kiln_barn | [Sample] Ash Glaze Chemistry Drop-in | Sample Ceramicist B | Ceramics | Day 1 | 1791810000000 | 1791813600000 | Sample studio session showing wood-ash test tiles and firing curves. | None required. | f34470b6b0f875bf5917cebbd043b732c7504e92939d89e75a40ba0e523bbe07 | kiln_salt_02 | SCHEDULED | 1 | 1797658621156
+  sample_sess_003 | sample_wood_studio | [Sample] Hand-Cut Dovetail Joinery | Sample Woodworker C | Woodworking | Day 1 | 1791802800000 | 1791808200000 | Sample workshop introducing marking gauges, dovetail saws, and chiselling. | Closed-toe shoes recommended. | 335f5da2aaff8dd7693c33b2d76f6e932a30ca0481cf8d0f5a0cad9fe7f42270 | wood_salt_01 | RESCHEDULED | 1 | 1797658621156
+  sample_sess_004 | sample_textile_loft | [Sample] Botanical Indigo Dyeing | Sample Weaver D | Textiles | Day 2 | 1791885600000 | 1791891000000 | Sample natural-dyeing demonstration using plant-based indigo vats. | Gloves supplied. | 2e5f201698bf588a95178f0b2ed1c3a9a9dcd775f8d31d69dd6a845e56f8e0c5 | text_salt_01 | SCHEDULED | 1 | 1797658621156
+  sample_sess_005 | sample_courtyard_hall | [Sample] Sustaining Small Craft Studios | Sample Panel E | Talk | Day 2 | 1791898200000 | 1791901800000 | Sample panel discussion on cooperative kiln spaces and local supply chains. | Step-free seating and hearing loop available. | 87725b0217441856d67cba4e87bea95bf1b3f914e5d513877daece5dc488c1f0 | talk_salt_01 | SCHEDULED | 1 | 1797658621156
+  sample_sess_006 | sample_kiln_barn | [Sample] Outdoor Raku Firing | Sample Ceramicist F | Ceramics | Day 2 | 1791903600000 | 1791909000000 | Sample weather-dependent session included to verify cancelled-session display. | Cancelled due to sample high-wind test scenario. | e8643e844acd7104412eedfea3a5e8e7ce46f3c6000749fad420b8ed2d593bb8 | clay_salt_01 | CANCELLED | 1 | 1797658621156
+
+=== TABLE: venues (rows=4) ===
+COLUMNS: venue_id | name | zone | description | map_reference | latitude | longitude | open_hours | guide_asset_path | is_accessible | is_active
+  sample_kiln_barn | [Sample] Kiln Barn | North Yard | Sample ceramics studio hosting wheel-throwing and glazing demonstrations. | Building A, Ground Floor | NULL | NULL | 09:30–17:30 | guides/venue_guide.html#sample_kiln_barn | 1 | 1
+  sample_wood_studio | [Sample] Timber Workshop | West Sheds | Sample woodworking bench space for hand-tool joinery and turning. | Building B, Unit 2 | NULL | NULL | 10:00–17:00 | guides/venue_guide.html#sample_wood_studio | 1 | 1
+  sample_textile_loft | [Sample] Textile Loft | East Mill | Sample weaving and natural-dye loft space on the upper mill level. | Building C, First Floor | NULL | NULL | 10:00–16:30 | guides/venue_guide.html#sample_textile_loft | 0 | 1
+  sample_courtyard_hall | [Sample] Courtyard Hall | Central Green | Sample main hall for maker talks, panels, and community showcases. | Building D, Main Hall | NULL | NULL | 09:00–18:00 | guides/venue_guide.html#sample_courtyard_hall | 1 | 1
+
+=== INDEXES ===
+  idx_passport_flags ON passport_entries
+  idx_sessions_day_start ON sessions
+  idx_sessions_venue_id ON sessions

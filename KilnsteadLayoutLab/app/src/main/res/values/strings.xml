@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">P1 – Layout Lab</string>
+    <string name="learner_id">Learner ID: UE-Edu-0001</string>
+    <string name="main_subtitle">Compare the same Kilnstead workshop screen built with five genuine Android root layouts.</string>
+
+    <!-- Selector buttons -->
+    <string name="btn_open_linear">1. LinearLayout</string>
+    <string name="btn_open_relative">2. RelativeLayout</string>
+    <string name="btn_open_table">3. TableLayout</string>
+    <string name="btn_open_frame">4. FrameLayout</string>
+    <string name="btn_open_constraint">5. ConstraintLayout</string>
+
+    <!-- Shared screen content across all 5 layouts -->
+    <string name="workshop_icon_desc">Workshop badge</string>
+    <string name="workshop_title">Sample Workshop</string>
+    <string name="workshop_subtitle">Ceramics · Kiln Barn</string>
+    <string name="workshop_time_label">Time</string>
+    <string name="workshop_time_value">09:00–10:30</string>
+    <string name="workshop_room_label">Room</string>
+    <string name="workshop_room_value">Building A</string>
+    <string name="action_save">Save</string>
+    <string name="action_back">Back</string>
+    <string name="msg_saved">Sample workshop saved (demo).</string>
+
+    <!-- Per-layout banner labels & descriptions -->
+    <string name="label_linear">LinearLayout</string>
+    <string name="desc_linear">Vertical stack with nested weighted rows.</string>
+    <string name="label_relative">RelativeLayout</string>
+    <string name="desc_relative">Views positioned relative to siblings and parent.</string>
+    <string name="label_table">TableLayout</string>
+    <string name="desc_table">Grid of TableRows with stretchColumns and layout_span.</string>
+    <string name="label_frame">FrameLayout</string>
+    <string name="desc_frame">Layered views positioned with layout_gravity and margins.</string>
+    <string name="label_constraint">ConstraintLayout</string>
+    <string name="desc_constraint">Flat hierarchy aligned by constraints and chains.</string>
+</resources>
+

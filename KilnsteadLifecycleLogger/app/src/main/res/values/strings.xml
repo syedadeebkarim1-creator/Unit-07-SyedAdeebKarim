@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">P2 – Lifecycle Logger</string>
+    <string name="learner_id">Learner ID: UE-Edu-0001</string>
+    <string name="subtitle">Logs all seven Activity lifecycle callbacks to Logcat (tag: KMW_Lifecycle) and preserves the counter across rotation.</string>
+    <string name="counter_label">Rotation-Safe Counter</string>
+    <string name="action_increment">+1</string>
+    <string name="action_reset">Reset</string>
+    <string name="log_heading">Lifecycle Event Log</string>
+    <string name="action_clear_log">Clear Log</string>
+    <string name="log_empty">No lifecycle events recorded yet.</string>
+</resources>
+

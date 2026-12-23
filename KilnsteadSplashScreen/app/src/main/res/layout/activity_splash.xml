@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash_gradient"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/splashContentGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="28dp"
+            android:paddingTop="24dp"
+            android:paddingEnd="28dp"
+            android:paddingBottom="24dp">
+
+            <!-- Medallion halo framing the artisan emblem -->
+            <FrameLayout
+                android:id="@+id/layoutEmblemHalo"
+                android:layout_width="148dp"
+                android:layout_height="148dp"
+                android:background="@drawable/bg_emblem_halo"
+                android:padding="14dp"
+                app:layout_constraintBottom_toTopOf="@id/tvSplashEyebrow"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed">
+
+                <ImageView
+                    android:id="@+id/ivSplashEmblem"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/splash_emblem_desc"
+                    android:src="@drawable/ic_kilnstead_emblem" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvSplashEyebrow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:letterSpacing="0.22"
+                android:text="@string/splash_eyebrow"
+                android:textAppearance="?attr/textAppearanceLabelSmall"
+                android:textColor="@color/kmw_primary"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/tvSplashTitle"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layoutEmblemHalo" />
+
+            <TextView
+                android:id="@+id/tvSplashTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="serif"
+                android:gravity="center"
+                android:letterSpacing="0.02"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/app_name"
+                android:textColor="@color/kmw_splash_fg"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/viewSplashDivider"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvSplashEyebrow"
+                app:layout_constraintWidth_max="480dp" />
+
+            <View
+                android:id="@+id/viewSplashDivider"
+                android:layout_width="48dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_divider_pill"
+                app:layout_constraintBottom_toTopOf="@id/tvSplashTagline"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvSplashTitle" />
+
+            <TextView
+                android:id="@+id/tvSplashTagline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center"
+                android:letterSpacing="0.14"
+                android:text="@string/splash_tagline"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/kmw_splash_fg_muted"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toTopOf="@id/progressSplash"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/viewSplashDivider" />
+
+            <ProgressBar
+                android:id="@+id/progressSplash"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="120dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="28dp"
+                android:indeterminate="true"
+                android:indeterminateTint="@color/kmw_primary"
+                android:progressBackgroundTint="@color/kmw_progress_track"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvSplashTagline" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <!-- Subtle anchored learner ID footer -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:minHeight="36dp"
+        android:paddingStart="16dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvSplashLearnerId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/learner_id"
+            android:textAppearance="?attr/textAppearanceLabelMedium"
+            android:textColor="@color/kmw_splash_fg_muted" />
+    </LinearLayout>
+
+</LinearLayout>

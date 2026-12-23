@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Kilnstead Makers Week</string>
+    <string name="learner_id">Learner ID: UE-Edu-0001</string>
+    <string name="splash_eyebrow">MAKERS FESTIVAL</string>
+    <string name="splash_tagline">CERAMICS  ·  TIMBER  ·  TEXTILES</string>
+    <string name="splash_emblem_desc">Kilnstead Makers Week emblem</string>
+    <string name="main_welcome_title">Welcome to Kilnstead Makers Week</string>
+    <string name="main_welcome_subtitle">P4 – Splash Screen Practice App</string>
+    <string name="main_welcome_body">The splash screen completed its 2-second transition cleanly and was removed from the back stack. Press Back at any time to exit.</string>
+</resources>

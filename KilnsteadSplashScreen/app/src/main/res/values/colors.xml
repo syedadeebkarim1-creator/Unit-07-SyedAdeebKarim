@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Refined Warm Cream, Terracotta & Dark Brown Palette (Light) -->
+    <color name="kmw_primary">#B35432</color>
+    <color name="kmw_primary_dark">#8C3B20</color>
+    <color name="kmw_on_primary">#FFFFFFFF</color>
+    <color name="kmw_primary_container">#F3DDD1</color>
+    <color name="kmw_on_primary_container">#3B1609</color>
+
+    <color name="kmw_surface">#F7F0E6</color>
+    <color name="kmw_surface_card">#FFFCF8</color>
+    <color name="kmw_on_surface">#2B1E17</color>
+    <color name="kmw_on_surface_muted">#6B574C</color>
+    <color name="kmw_outline">#E2D4C4</color>
+
+    <!-- Splash gradient & medallion -->
+    <color name="kmw_splash_bg_top">#FCF7F0</color>
+    <color name="kmw_splash_bg_bottom">#EFE2D1</color>
+    <color name="kmw_splash_bg">#F7F0E6</color>
+    <color name="kmw_splash_fg">#2B1E17</color>
+    <color name="kmw_splash_fg_muted">#6B574C</color>
+    <color name="kmw_halo_fill">#FFFDF9</color>
+    <color name="kmw_halo_stroke">#D9BCA8</color>
+    <color name="kmw_emblem_cream">#F7F0E6</color>
+    <color name="kmw_emblem_dark">#4A2E20</color>
+    <color name="kmw_progress_track">#E5D5C5</color>
+
+    <!-- Footer -->
+    <color name="kmw_footer_bg">#ECE1D3</color>
+    <color name="kmw_footer_fg">#4A3A31</color>
+</resources>

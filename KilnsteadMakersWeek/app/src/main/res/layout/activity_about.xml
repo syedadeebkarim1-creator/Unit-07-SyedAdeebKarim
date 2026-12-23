@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kmw_surface"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/kmw_surface_card"
+        app:titleTextColor="@color/kmw_on_surface" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/kmw_outline" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/kmw_space_lg">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/kmw_primary_container"
+                app:cardCornerRadius="@dimen/kmw_card_radius"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/kmw_space_lg">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/about_learner_heading"
+                        android:textAppearance="?attr/textAppearanceLabelLarge"
+                        android:textColor="@color/kmw_on_primary_container" />
+
+                    <TextView
+                        android:id="@+id/tvAboutLearnerId"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/kmw_space_xs"
+                        android:text="@string/learner_id"
+                        android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                        android:textColor="@color/kmw_on_primary_container"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_md"
+                app:cardBackgroundColor="@color/kmw_surface_card"
+                app:cardCornerRadius="@dimen/kmw_card_radius"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/kmw_outline"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/kmw_space_lg">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_name"
+                        android:textAppearance="?attr/textAppearanceTitleLarge"
+                        android:textColor="@color/kmw_on_surface" />
+
+                    <TextView
+                        android:id="@+id/tvAboutVersion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/kmw_space_xs"
+                        android:textAppearance="?attr/textAppearanceBodySmall"
+                        android:textColor="@color/kmw_on_surface_muted" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/kmw_space_md"
+                        android:text="@string/about_description"
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:textColor="@color/kmw_on_surface" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_md"
+                app:cardBackgroundColor="@color/kmw_surface_card"
+                app:cardCornerRadius="@dimen/kmw_card_radius"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/kmw_outline"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/kmw_space_lg">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/about_data_heading"
+                        android:textAppearance="?attr/textAppearanceTitleMedium"
+                        android:textColor="@color/kmw_on_surface" />
+
+                    <TextView
+                        android:id="@+id/tvAboutDataSource"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/kmw_space_xs"
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:textColor="@color/kmw_on_surface_muted" />
+
+                    <TextView
+                        android:id="@+id/tvAboutDataVersion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/kmw_space_xs"
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:textColor="@color/kmw_on_surface_muted" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/kmw_space_sm"
+                        android:text="@string/sample_data_notice"
+                        android:textAppearance="?attr/textAppearanceBodySmall"
+                        android:textColor="@color/kmw_status_warning_fg" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/kmw_space_md"
+                app:cardBackgroundColor="@color/kmw_surface_card"
+                app:cardCornerRadius="@dimen/kmw_card_radius"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/kmw_outline"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/kmw_space_lg">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/about_security_heading"
+                        android:textAppearance="?attr/textAppearanceTitleMedium"
+                        android:textColor="@color/kmw_on_surface" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/kmw_space_xs"
+                        android:text="@string/about_security_body"
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:textColor="@color/kmw_on_surface_muted" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/include_learner_footer" />
+
+</LinearLayout>
+
